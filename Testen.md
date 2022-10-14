@@ -1,0 +1,3 @@
+Om de pagina te testen heb ik vooral gebruik gemaakt van de dev tools van mijn browser om de layout op verschillende schermgroottes te testen. Dit is zonder problemen verlopen. Ook heb ik de geolocation op verschillende browsers getest en dit verliep zonder problemen. Ik heb het ontwerp ook op mijn telefoon getest en de layout klopt hier ook maar hier liep ik wel tegen een probleem aan. Het blijkt dat op bepaalde browsers de map niet correct wordt weergeven en als een "in development" map weergeven. Dit komt waarschijnlijk door een probleem met de betaalgegevens gelinkt aan de API en kan opgelost worden.
+
+![Screenshot_20221014-031213_Samsung Internet](https://user-images.githubusercontent.com/45001009/195739622-0636c8ce-56dd-486b-b8ae-3c1e0a5234fc.jpg)
