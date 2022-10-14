@@ -25,3 +25,8 @@ Hiermee was de basis van het project volledig opgezet en dit kwam toevallig over
 
 ![image](https://user-images.githubusercontent.com/45001009/195733589-4c0bd17d-54d7-4cc4-be39-fc4e1af9c660.png)
 
+Het laatste deel van de bouw fase bestond vooral uit de styling met toevoeging van hovers en dergelijke en het optimaliseren van de mobiele layout. Om dit te bereiken heb ik de zoekbar verstopt na de verschillende media breakpoints en vervangen door een zoek icoon. Na hier op te klikken komt er een extra zoekbar te voorschijn onder de header.
+
+![image](https://user-images.githubusercontent.com/45001009/195739153-238bcb00-2495-48fa-a42d-639a90b3e368.png)
+![image](https://user-images.githubusercontent.com/45001009/195739178-6b2e72fe-0041-458e-88c7-d76adeca2e6a.png)
+
